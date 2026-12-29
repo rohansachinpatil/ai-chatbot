@@ -12,7 +12,7 @@ app_port: 7860
 A responsive, Gemini-styled AI chatbot powered by Mistral AI and FastAPI.
 
 ## Live Demo
-- **Live App (Vercel):** [https://ai-chatbot-pnb8.vercel.app/](https://ai-chatbot-pnb8.vercel.app/)
+- **Live App (Vercel):** [https://ai-chatbot-phi-one.vercel.app/](https://ai-chatbot-phi-one.vercel.app/)
 
 ## Features
 - **FastAPI Backend**: Fast, lightweight API.
